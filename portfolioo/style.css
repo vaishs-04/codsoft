@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: #222;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  background: #444;
+  color: white;
+}
+
+.hero img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.hero .btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #007bff;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px;
+  background: white;
+  text-align: center;
+}
+
+.about-content {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.about img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+/* SKILLS */
+.skills {
+  background: #eee;
+  padding: 60px;
+  text-align: center;
+}
+
+.skills ul {
+  list-style: none;
+}
+
+.skills li {
+  margin: 10px 0;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 60px;
+  text-align: center;
+}
+
+.project-card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+.project-card img {
+  width: 100%;
+}
+
+/* CONTACT */
+.contact {
+  background: #333;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
